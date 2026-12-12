@@ -3265,5 +3265,81 @@
     "prev_video_count": 400,
     "daily_sub_change": 300,
     "daily_view_change": 677281
+  },
+  {
+    "channel_id": "UC32OUcZzDcP3G78TS9iaQcA",
+    "title": "哥伦比娅与芙宁娜",
+    "description": "欢迎加入【哥伦比娅与芙宁娜】频道~\n在这里，我们将用心创作每一个视频，通过精心设计的角色扮演\n\n我们的频道不仅仅是关于角色扮演，你一定不能错过我们的频道。如果你喜欢我们的视频，请不要忘记订阅频道并点击小铃铛图标。\n\n请放心，我们严格遵守平台规则，所有视频内容都是原创的，严格保护版权，侵权必究！\n",
+    "custom_url": "@yuanshenqidong-t2f",
+    "country": "US",
+    "published_at": "2026-03-11T08:52:19.488986Z",
+    "thumbnail": "https://yt3.ggpht.com/FBsi9KUSviGLLQkNzoR-g2aiqzkD0OC-YETzYbkQMPS4ijZjggaYu7ldT-4R7y5EzLDB5VWax_w=s800-c-k-c0x00ffffff-no-rj",
+    "banner": "",
+    "subscriber_count": 1260000,
+    "video_count": 2680,
+    "view_count": 3070351126,
+    "hidden_subscriber_count": false,
+    "keywords": "",
+    "fetched_at": "2026-12-12T16:45:20.094506",
+    "is_tracked": true,
+    "is_manual": false,
+    "notes": "",
+    "primary_tags": [
+      "杂谈"
+    ],
+    "secondary_tags": [
+      "角色攻略"
+    ],
+    "language": "英语",
+    "region_tag": "美区",
+    "is_managed": false,
+    "added_at": "2026-12-12T16:45:20.094546",
+    "discovered_videos": 1,
+    "discovered_total_views": 1822714,
+    "custom_notes": "",
+    "tags": [
+      "auto_discovered",
+      "杂谈",
+      "角色攻略"
+    ]
+  },
+  {
+    "channel_id": "UCde0opz8CKDW9GbXKSYlDgA",
+    "title": "Voltyea",
+    "description": "I am Voltyea (Volt-ee). Don't call me Volt YEAH. I'm mostly a Genshin player, hence my videos mostly about Genshin Impact. If you want, feel free to browse some videos and if you enjoy, subscribe and become a De-Volty...get it?\n\nSorry for the Cyno impression... but do subscribe :)\n\nGlobal Business contact: volty@thisisafk.com\nChinese Brand Business contact: voltyea@pinfluences.com\n",
+    "custom_url": "@voltyea",
+    "country": "US",
+    "published_at": "2021-12-10T03:35:52.860974Z",
+    "thumbnail": "https://yt3.ggpht.com/G21mdKGZdm0uRoYUKCZuLVXBeu5lN3Q8h9rQyCExgPS8aHbHfQaF5JmAbuMJZn9H6ePvTdBKgAA=s800-c-k-c0x00ffffff-no-rj",
+    "banner": "https://yt3.googleusercontent.com/Bf3kcUp3TcJpxdGsJ4yd5cSyNiixIxiUwLPA3dRhrejNyyYWFHhpoFjcyH1sRKqcfw9cJ9y0oQ",
+    "subscriber_count": 205000,
+    "video_count": 572,
+    "view_count": 51154220,
+    "hidden_subscriber_count": false,
+    "keywords": "Voltyea \"Genshin Impact Challenges\" \"Genshin Impact\" \"Genshin lets plays\" Volty",
+    "fetched_at": "2026-12-12T16:45:20.095373",
+    "is_tracked": true,
+    "is_manual": false,
+    "notes": "",
+    "primary_tags": [
+      "玩法"
+    ],
+    "secondary_tags": [
+      "特殊命题挑战",
+      "美术、音乐赏析"
+    ],
+    "language": "英语",
+    "region_tag": "美区",
+    "is_managed": false,
+    "added_at": "2026-12-12T16:45:20.095425",
+    "discovered_videos": 1,
+    "discovered_total_views": 139695,
+    "custom_notes": "",
+    "tags": [
+      "auto_discovered",
+      "玩法",
+      "特殊命题挑战",
+      "美术、音乐赏析"
+    ]
   }
 ]
