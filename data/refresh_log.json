@@ -1,16 +1,5 @@
 [
   {
-    "timestamp": "2026-09-03T07:04:50.993163",
-    "status": "success",
-    "message": "Full refresh completed",
-    "stats": {
-      "videos_fetched": 73,
-      "reserve_creators": 41,
-      "managed_creators": 35,
-      "dedup_removed": 0
-    }
-  },
-  {
     "timestamp": "2026-09-04T07:09:01.365080",
     "status": "success",
     "message": "Full refresh completed",
@@ -1095,6 +1084,17 @@
     "stats": {
       "videos_fetched": 71,
       "reserve_creators": 73,
+      "managed_creators": 35,
+      "dedup_removed": 0
+    }
+  },
+  {
+    "timestamp": "2026-12-13T15:48:55.415315",
+    "status": "success",
+    "message": "Full refresh completed",
+    "stats": {
+      "videos_fetched": 74,
+      "reserve_creators": 75,
       "managed_creators": 35,
       "dedup_removed": 0
     }
