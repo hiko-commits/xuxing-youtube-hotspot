@@ -3351,5 +3351,81 @@
     "prev_video_count": 574,
     "daily_sub_change": 0,
     "daily_view_change": 36875
+  },
+  {
+    "channel_id": "UCZr9kgd5ZW8tO6XGS74sGOQ",
+    "title": "Mordex Tryhard",
+    "description": "Creador de Genshin! business mail: mordex@amg.gg",
+    "custom_url": "@mordextryhard",
+    "country": "ES",
+    "published_at": "2021-03-04T10:41:07.998521Z",
+    "thumbnail": "https://yt3.ggpht.com/Fr_ROQIMxH-1ZB3GwIbFlibpB6LXOZIfy0Md2u1LdxIHpH9ZU5qC4s7-mjnwbbrYTBpJVkiWrQ=s800-c-k-c0x00ffffff-no-rj",
+    "banner": "https://yt3.googleusercontent.com/PmP1K7RUMKPVyF1obERa1jnrTKZG4EhQmWjYA8kKNtHrKI_eSWXrKp4KXhl1m3BflJGkcIuPX70",
+    "subscriber_count": 253000,
+    "video_count": 1069,
+    "view_count": 84713405,
+    "hidden_subscriber_count": false,
+    "keywords": "Mordex \"Mordex Tryhard\" \"Genshin Impact\" Genshin \"Genshin lore\" \"lore de Genshin\" \"teorías Genshin\" \"Genshin español\" \"Genshin Impact español\" Teyvat HoYoverse Paimon Viajero \"retos Genshin\" gacha",
+    "fetched_at": "2026-12-19T07:40:39.164469",
+    "is_tracked": true,
+    "is_manual": false,
+    "notes": "",
+    "primary_tags": [
+      "杂谈"
+    ],
+    "secondary_tags": [
+      "游戏试玩",
+      "设定解析"
+    ],
+    "language": "西班牙语",
+    "region_tag": "欧区",
+    "is_managed": false,
+    "added_at": "2026-12-19T07:40:39.164522",
+    "discovered_videos": 1,
+    "discovered_total_views": 644036,
+    "custom_notes": "",
+    "tags": [
+      "auto_discovered",
+      "杂谈",
+      "游戏试玩",
+      "设定解析"
+    ]
+  },
+  {
+    "channel_id": "UCM8PYBRGM-TfdNnYjVSlCbw",
+    "title": "Minsleif",
+    "description": "#1 Dainsleif Main ⟡ Leify Lore Keeper ⟡ Official HoYoCreator\n\n\"I read the lore so that you don't have to\"\n\nhttps://www.twitch.tv/Minsleif\n",
+    "custom_url": "@minsleif",
+    "country": "US",
+    "published_at": "2021-03-17T03:25:49.908327Z",
+    "thumbnail": "https://yt3.ggpht.com/KncdoIpwl2pnXdp_z81Ib83oR-7JB0rcnoA1aeGyv8YDYe8j5tBd9An4Qeqjqfc3VsLYOrYC2TQ=s800-c-k-c0x00ffffff-no-rj",
+    "banner": "https://yt3.googleusercontent.com/QcxBDO_6L52JFpEJJN5DEP6b1rC0T_ZCnyOzSK2dZ63jY3avqMlmMjYxfsZRSyBuEl0Ehyk6uA",
+    "subscriber_count": 428000,
+    "video_count": 415,
+    "view_count": 124192091,
+    "hidden_subscriber_count": false,
+    "keywords": "",
+    "fetched_at": "2026-12-19T07:40:39.164869",
+    "is_tracked": true,
+    "is_manual": false,
+    "notes": "",
+    "primary_tags": [
+      "杂谈"
+    ],
+    "secondary_tags": [
+      "设定解析"
+    ],
+    "language": "英语",
+    "region_tag": "美区",
+    "is_managed": false,
+    "added_at": "2026-12-19T07:40:39.164911",
+    "discovered_videos": 1,
+    "discovered_total_views": 252284,
+    "custom_notes": "",
+    "tags": [
+      "auto_discovered",
+      "杂谈",
+      "设定解析"
+    ]
   }
 ]
