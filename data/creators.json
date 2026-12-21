@@ -3437,5 +3437,42 @@
     "prev_video_count": 415,
     "daily_sub_change": 1000,
     "daily_view_change": 81613
+  },
+  {
+    "channel_id": "UCHWSmTZltXaWVxgA_Zgyv0w",
+    "title": "Doron’s World",
+    "description": "Professional Yapper ",
+    "custom_url": "@doronsworld",
+    "country": "US",
+    "published_at": "2013-09-04T03:49:52Z",
+    "thumbnail": "https://yt3.ggpht.com/UnaChV-_DSflJX-0A1-_ayBwO19446iJulVOx1_zhol-FsaUWivIMi_ipcwUDY2fjVjOvdYaCA=s800-c-k-c0x00ffffff-no-rj",
+    "banner": "https://yt3.googleusercontent.com/ad3bYor_m5ppIIc2TN_97Hh-Gop0J4chpCzNphgVqjftDxyF20GXIvmaJX8Gw7tDoX_6SnwK",
+    "subscriber_count": 1090000,
+    "video_count": 3276,
+    "view_count": 2143660883,
+    "hidden_subscriber_count": false,
+    "keywords": "",
+    "fetched_at": "2026-12-21T08:41:27.173080",
+    "is_tracked": true,
+    "is_manual": false,
+    "notes": "",
+    "primary_tags": [
+      "杂谈"
+    ],
+    "secondary_tags": [
+      "大世界收集"
+    ],
+    "language": "英语",
+    "region_tag": "美区",
+    "is_managed": false,
+    "added_at": "2026-12-21T08:41:27.173107",
+    "discovered_videos": 1,
+    "discovered_total_views": 1159504,
+    "custom_notes": "",
+    "tags": [
+      "auto_discovered",
+      "杂谈",
+      "大世界收集"
+    ]
   }
 ]
