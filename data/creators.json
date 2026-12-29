@@ -3531,5 +3531,42 @@
     "prev_video_count": 108,
     "daily_sub_change": 10,
     "daily_view_change": 22873
+  },
+  {
+    "channel_id": "UC52YgT6TITyBpck82V_N_8g",
+    "title": "ElMariana Gaming",
+    "description": "Hola soy ElMariana en mis videos encontraras resúmenes de mis directos de Twitch en donde me gusta hacer desmadre y pasarla bien :)",
+    "custom_url": "@elmarianajuega",
+    "country": "MX",
+    "published_at": "2017-01-13T03:19:18Z",
+    "thumbnail": "https://yt3.ggpht.com/t16_Pq0Sz1Uyarqx4C5D-gh_jnksw75EWBZsiYoieE_0x3iH8x0UKEeWT87MBTzTQABoJFHl=s800-c-k-c0x00ffffff-no-rj",
+    "banner": "https://yt3.googleusercontent.com/-K0cGXCnGhojNzhdyFcwoHfF4sVpCXeno1tbg4LTIdz6sjGQ6PERKYYolxrnV2OVM4t1qRpSuQ",
+    "subscriber_count": 9950000,
+    "video_count": 1055,
+    "view_count": 2518906504,
+    "hidden_subscriber_count": false,
+    "keywords": "gameplays \"momentos divertidos\" \"momentos graciosos\" elmariana \"el mariana\" \"elmariana simuladores\" \"el mariana simuladores\" elmarianaa ELMARIANA simulador \"elmariana terror\" \"terror elmariana\" \"el mariana terror\" \"terror el mariana\" \"simulador elmariana\" \"simulador el mariana\" \"elmariana juega\" elmarianajuega \"juega elmariana\"",
+    "fetched_at": "2026-12-29T09:20:34.775377",
+    "is_tracked": true,
+    "is_manual": false,
+    "notes": "",
+    "primary_tags": [
+      "玩法"
+    ],
+    "secondary_tags": [
+      "杂谈/吐槽"
+    ],
+    "language": "西班牙语",
+    "region_tag": "美区",
+    "is_managed": false,
+    "added_at": "2026-12-29T09:20:34.775443",
+    "discovered_videos": 1,
+    "discovered_total_views": 2672817,
+    "custom_notes": "",
+    "tags": [
+      "auto_discovered",
+      "玩法",
+      "杂谈/吐槽"
+    ]
   }
 ]
